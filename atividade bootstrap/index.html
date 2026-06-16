@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Site de Noticias</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@300;400;700&display=swap");
+
+      body {
+        background: #f4f1ea;
+        font-family: "Nunito", sans-serif;
+      }
+
+      header {
+        background: #d83520 !important;
+        background: linear-gradient(to right, #4b6cb7, #182848) !important;
+        border-radius: 15px !important;
+      }
+
+      header h1 {
+        font-family: "Pacifico", cursive;
+        color: #ebece8;
+      }
+
+      header p {
+        color: #f5f5f5;
+      }
+
+      .card {
+        border: none !important;
+        border-radius: 12px;
+        transition: 0.3s;
+      }
+
+      .card:hover {
+        transform: scale(1.02);
+      }
+
+      .card img {
+        height: 220px;
+        object-fit: cover;
+      }
+
+      .principal img {
+        height: 500px;
+      }
+
+      .card-body h5 {
+        color: #001069;
+        font-weight: bold;
+      }
+
+      .card-title {
+        color: #c62828;
+      }
+
+      .card-body p {
+        color: #444;
+      }
+
+      .bg-primary {
+        background: #9b7af5 !important;
+      }
+
+      .bg-danger {
+        background: #008fef !important;
+      }
+
+      .border-primary {
+        border: 2px solid #9b7af5 !important;
+      }
+
+      aside .card:nth-child(1) {
+        background: #fff8e1;
+      }
+
+      aside .card:nth-child(2) {
+        background: #e8f5e9;
+      }
+
+      main .card {
+        box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.15);
+      }
+
+      a {
+        text-decoration: none;
+      }
+
+      strong {
+        color: #d81b60;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container py-4">
+      <header class="bg-dark text-white text-center py-5 rounded shadow mb-4">
+        <h1 class="display-3 fw-bold">Notícia todo dia</h1>
+        <p class="lead mb-0">Portal de Notícias</p>
+      </header>
+
+      <section class="row g-4 mb-4">
+        <div class="col-lg-8">
+          <div class="card shadow border-0 principal">
+            <a
+              href="https://g1.globo.com/fantastico/noticia/2026/06/02/show-dos-hormonizados-influencers-fazem-uso-de-anabolizantes-virar-espetaculo-nas-redes.ghtml"
+              target="_blank"
+            >
+              <img
+                src="/assets/img/Manchete principal.avif"
+                class="card-img-top"
+                alt=""
+              />
+            </a>
+
+            <div class="card-body">
+              <p class="card-text">
+                "Show dos hormonizados": influencers fazem uso de anabolizantes
+                virar espetáculo nas redes.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="card shadow-sm border-0 mb-4">
+            <a
+              href="https://g1.globo.com/tecnologia/noticia/2026/06/02/pcs-com-ia-o-que-e-a-nova-aposta-da-nvidia-e-como-ela-pode-mudar-a-forma-de-usar-notebooks.ghtml"
+              target="_blank"
+            >
+              <img
+                src="/assets/img/Manchete1.avif"
+                class="card-img-top"
+                alt=""
+              />
+            </a>
+
+            <div class="card-body">
+              <p>
+                PCs com IA: o que é a nova aposta da Nvidia e como ela pode
+                mudar a forma de usar notebooks.
+              </p>
+            </div>
+          </div>
+
+          <div class="card shadow-sm border-0">
+            <a
+              href="https://g1.globo.com/tecnologia/noticia/2026/06/01/florida-processa-openai-por-danos-do-chatgpt-a-criancas.ghtml"
+              target="_blank"
+            >
+              <img
+                src="/assets/img/Manchete2.avif"
+                class="card-img-top"
+                alt=""
+              />
+            </a>
+
+            <div class="card-body">
+              <p>
+                Dona do ChatGPT é acusada nos EUA de causar danos a crianças.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="row g-4">
+        <aside class="col-lg-3">
+          <div class="card shadow-sm border-0 mb-4">
+            <a
+              href="https://gauchazh.clicrbs.com.br/passo-fundo/geral/noticia/2026/06/panambi-conquista-indicacao-geografica-do-kasekuchen-tradicional-torta-alema-de-queijo-cmpwx1mfd00ld013d0pmv7s6o.html"
+              target="_blank"
+            >
+              <img src="/assets/img/Manchete3.webp" width="250" />
+            </a>
+            <div class="card-body">
+              <h5>
+                Panambi conquista Indicação Geográfica do Käsekuchen,
+                tradicional torta alemã de queijo.
+              </h5>
+            </div>
+          </div>
+
+          <div class="card shadow-sm border-0">
+            <a
+              href="https://g1.globo.com/pop-arte/g1-ja-viu/noticia/2026/06/02/mestres-do-universo-abraca-cafonice-de-he-man-em-aventura-ridicula-e-divertida-g1-ja-viu.ghtml"
+              target="_blank"
+            >
+              <img src="/assets/img/Manchete4.avif" width="250" />
+            </a>
+
+            <div class="card-body">
+              <h5>
+                'Mestres do Universo' abraça cafonice de He-Man em aventura
+                ridícula e divertida.
+              </h5>
+            </div>
+          </div>
+        </aside>
+
+        <main class="col-lg-9">
+          <div class="card shadow border-0 mb-4">
+            <div class="card-header bg-primary text-white">
+              <h3 class="mb-0">Esporte</h3>
+            </div>
+
+            <div class="card-body">
+              <div class="row g-4">
+                <div class="col-md-4">
+                  <div class="card h-100">
+                    <a
+                      href="https://g1.globo.com/pop-arte/moda-e-beleza/noticia/2026/06/02/as-camisas-mais-iconicas-de-todas-as-copas-e-o-que-as-tornam-as-melhores.ghtml"
+                      target="_blank"
+                    >
+                      <img
+                        src="/assets/img/manchete esportes 1.avif"
+                        width="250"
+                      />
+                    </a>
+                    <div class="card-body">
+                      <p>
+                        As camisas mais icônicas de todas as Copas — e o que as
+                        tornam as melhores.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-4">
+                  <div class="card h-100">
+                    <a
+                      href="https://g1.globo.com/jornal-nacional/noticia/2026/04/22/uniforme-da-copa-de-1994-calcao-do-ronaldo-e-ate-grama-da-conquista-do-penta-conheca-colecionador-que-tem-700-camisas-do-brasil.ghtml"
+                      target="_blank"
+                    >
+                      <img src="/assets/img/Manchete esportes 3.avif" width="250" />
+                    </a>
+                    <div class="card-body">
+                      <p>Uniforme da Copa de 1994, calção do Ronaldo e até grama do penta:
+              conheça colecionador que tem 700 camisas do Brasil.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-4">
+                  <div class="card h-100 border-primary">
+                    <div class="card-header bg-primary text-white">
+                      Campeonato
+                    </div>
+
+                    <div class="card-body">
+                      <div class="d-flex justify-content-between mb-3">
+                        <span>⚽ Time A</span>
+                        <strong>3 x 2</strong>
+                        <span>Time B ⚽</span>
+                      </div>
+
+                      <div class="d-flex justify-content-between">
+                        <span>⚽ Time C</span>
+                        <strong>4 x 1</strong>
+                        <span>Time D ⚽</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card shadow border-0">
+            <div class="card-header bg-danger text-white">
+              <h3 class="mb-0">Entretenimento</h3>
+            </div>
+
+            <div class="card-body">
+              <div class="row g-4">
+                <div class="col-md-4">
+                  <div class="card h-100">
+                    <a
+                      href="https://www.cnnbrasil.com.br/esportes/esports/cbf-firma-parceria-e-licencia-brasileirao-em-game-da-konami-saiba-mais/"
+                      target="_blank"
+                    >
+                      <img src="/assets/img/entre1.webp" width="250" />
+                    </a>
+                    <div class="card-body">
+                      <p>CBF firma parceria e licencia Brasileirão em game da Konami.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-4">
+                  <div class="card h-100">
+                    <a
+                      href="https://www.cnnbrasil.com.br/esportes/esports/principe-william-participa-de-torneio-de-esports-na-arabia-saudita/"
+                      target="_blank"
+                    >
+                      <img src="/assets/img/entre2.webp" width="250" />
+                    </a>
+                    <div class="card-body">
+                      <p>Príncipe William participa de torneio de eSports na Arábia Saudita.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-4">
+                  <div class="card h-100">
+                    <a
+                      href="https://www.cnnbrasil.com.br/esportes/esports/neymar-e-adicionado-ao-ea-sports-fc-26-apos-update-da-selecao-veja-overall/"
+                      target="_blank"
+                    >
+                      <img src="/assets/img/entre3.webp" width="250" />
+                    </a>
+                    <div class="card-body">
+                      <p>Neymar é adicionado ao EA Sports FC 26 após update da Seleção.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+      </section>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
